@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Copenhagen268
 
-<!--
-**Copenhagen268/Copenhagen268** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer · PHP
 
-Here are some ideas to get you started:
+> Yo! I'm a hobbyist developer. Enjoys writing C#. Learning Lithuanian. ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Any fun fact?**
+I name my servers after Greek gods.
+
+**What do you do outside of code?**
+Loves self-hosting and street photography. Happiest with a coffee and a blank page.
+
+**Which languages do you speak?**
+Croatian & Indonesian speaker.
+
+**What do you do?**
+I'm a technical writer. Writing software, learning in public. Based in Cambridge, US.
+
+**What do you work with?**
+Java, Python & Flask, Scala, Lua, Haskell.
